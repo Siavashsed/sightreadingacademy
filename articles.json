@@ -648,5 +648,41 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Playing With Other People Teaches What Solo Practice Never Will",
+    "slug": "what-changes-playing-with-others",
+    "meta_description": "What changes when you start playing with other people: time, listening and reading all shift. A working teacher explains what to practice first.",
+    "date": "December 02, 2026",
+    "date_iso": "2026-12-02",
+    "author": "Jonas Eklund",
+    "image": "https://images.pexels.com/photos/8041016/pexels-photo-8041016.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "royalsocietypublishing.org",
+      "doi.org"
+    ],
+    "posted_iso": "2026-12-02",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "The 2021 Aerosol Study That Got School Music Rooms Open Again",
+    "slug": "2021-aerosol-study-school-music-reopening",
+    "meta_description": "How the 2021 performing arts aerosol findings reshaped school music rehearsals, and what drummers, pianists and string players should take from it.",
+    "date": "August 19, 2021",
+    "date_iso": "2021-08-19",
+    "author": "Rachel Kim",
+    "image": "https://images.pexels.com/photos/13181131/pexels-photo-13181131.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "nfhs.org",
+      "nafme.org",
+      "nammfoundation.org"
+    ],
+    "posted_iso": "2026-12-02",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
