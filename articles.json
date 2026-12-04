@@ -701,5 +701,21 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Left Hand Isn't Weak, It's Reading Late",
+    "slug": "left-hand-lags-behind-right-piano",
+    "meta_description": "Why your left hand lags behind your right at the piano, and the reading and practice fixes that close the gap in weeks, not years.",
+    "date": "December 04, 2026",
+    "date_iso": "2026-12-04",
+    "author": "Rachel Kim",
+    "image": "https://images.pexels.com/photos/32705510/pexels-photo-32705510.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "pubmed.ncbi.nlm.nih.gov"
+    ],
+    "posted_iso": "2026-12-04",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
