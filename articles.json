@@ -717,5 +717,21 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Piano Key Signatures in Two Seconds, No Circle of Fifths Needed",
+    "slug": "read-piano-key-signatures-fast",
+    "meta_description": "Read piano key signatures fast with two rules and one minor-key trick. A working pianist's shortcut for every major and minor key, plus a five-minute drill.",
+    "date": "December 05, 2026",
+    "date_iso": "2026-12-05",
+    "author": "Jonas Eklund",
+    "image": "https://images.pexels.com/photos/8520421/pexels-photo-8520421.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "doi.org"
+    ],
+    "posted_iso": "2026-12-05",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
