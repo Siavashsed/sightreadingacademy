@@ -733,5 +733,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Stop Reading Notes, Start Reading Shifts: Higher-Position Violin Without the Panic",
+    "slug": "violin-sight-reading-higher-positions",
+    "meta_description": "Sight-read violin in higher positions without freezing. Learn to read shifts, anchor to landmarks and fix ledger-line panic with a 10-minute routine.",
+    "date": "December 06, 2026",
+    "date_iso": "2026-12-06",
+    "author": "Jordan Webb",
+    "image": "https://images.pexels.com/photos/6671406/pexels-photo-6671406.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "opg.optica.org",
+      "tandfonline.com",
+      "imslp.org"
+    ],
+    "posted_iso": "2026-12-06",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
