@@ -751,5 +751,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Snare Drum Sight-Reading Starts With Quarter Notes, Not Sixteenths",
+    "slug": "snare-drum-sight-reading-progression",
+    "meta_description": "A practical progression for sight-reading rhythm patterns on the snare drum, from quarter notes to sixteenths, with a daily routine that actually sticks.",
+    "date": "December 07, 2026",
+    "date_iso": "2026-12-07",
+    "author": "Jonas Eklund",
+    "image": "https://images.pexels.com/photos/30642556/pexels-photo-30642556.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "tandfonline.com",
+      "journals.sagepub.com",
+      "pas.org"
+    ],
+    "posted_iso": "2026-12-07",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
