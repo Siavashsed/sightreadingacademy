@@ -769,5 +769,22 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Lose Your Place Mid-Piece? Skip Ahead to the Next Downbeat",
+    "slug": "recover-when-you-lose-your-place",
+    "meta_description": "Lost your place while sight-reading? Stop hunting for the missing note and rejoin at the next downbeat. Here's how to recover without stopping.",
+    "date": "December 08, 2026",
+    "date_iso": "2026-12-08",
+    "author": "Jonas Eklund",
+    "image": "https://images.pexels.com/photos/8520465/pexels-photo-8520465.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "link.springer.com",
+      "tandfonline.com"
+    ],
+    "posted_iso": "2026-12-08",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
