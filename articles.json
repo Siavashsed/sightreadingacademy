@@ -786,5 +786,41 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Higher-Position Violin Sight-Reading Starts When You Stop Watching Your Left Hand",
+    "slug": "violin-higher-positions-without-looking",
+    "meta_description": "Violin sight-reading in higher positions gets easier when you stop looking at the fingerboard. Landmarks, shifts and drills that actually work.",
+    "date": "December 09, 2026",
+    "date_iso": "2026-12-09",
+    "author": "Jordan Webb",
+    "image": "https://images.pexels.com/photos/8197292/pexels-photo-8197292.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "newt.phys.unsw.edu.au",
+      "opg.optica.org",
+      "tandfonline.com"
+    ],
+    "posted_iso": "2026-12-09",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "MuseScore 4 Landed in July 2022 and Quietly Changed Sight-Reading Practice",
+    "slug": "musescore-4-2022-sight-reading-practice",
+    "meta_description": "MuseScore 4 shipped free in July 2022 with real instrument playback. Here's what it changed for sight-reading practice, and where it fell short.",
+    "date": "April 24, 2022",
+    "date_iso": "2022-04-24",
+    "author": "Rachel Kim",
+    "image": "https://images.pexels.com/photos/7521295/pexels-photo-7521295.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "musescore.org",
+      "journals.sagepub.com"
+    ],
+    "posted_iso": "2026-12-09",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
