@@ -839,5 +839,22 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Thirty Seconds Before Bar One Decides Your Sight-Reading Score",
+    "slug": "scan-a-piece-30-seconds-before-playing",
+    "meta_description": "Scan a piece in 30 seconds before you play: a three-stage routine from working drum, piano and violin teachers that catches traps early.",
+    "date": "December 11, 2026",
+    "date_iso": "2026-12-11",
+    "author": "Jonas Eklund",
+    "image": "https://images.pexels.com/photos/6632373/pexels-photo-6632373.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "royalsocietypublishing.org",
+      "tandfonline.com"
+    ],
+    "posted_iso": "2026-12-11",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
