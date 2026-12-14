@@ -873,5 +873,22 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Eyes Should Read Drum Fills in Chunks, Not Notes",
+    "slug": "reading-drum-fills-in-groupings",
+    "meta_description": "Reading drum fills gets easier when you see beat-sized groupings instead of single notes. Here's the drill that fixed it for me and my students.",
+    "date": "December 14, 2026",
+    "date_iso": "2026-12-14",
+    "author": "Rachel Kim",
+    "image": "https://images.pexels.com/photos/6671606/pexels-photo-6671606.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "pubmed.ncbi.nlm.nih.gov",
+      "psycnet.apa.org"
+    ],
+    "posted_iso": "2026-12-14",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
