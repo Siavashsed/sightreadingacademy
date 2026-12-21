@@ -908,5 +908,41 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Every Sight-Reading Mistake You Repeat Becomes Your Default",
+    "slug": "practice-sight-reading-without-bad-habits",
+    "meta_description": "Learn to practice sight-reading without reinforcing bad habits: pick the right tempo, keep your eyes ahead, and stop rehearsing your mistakes.",
+    "date": "December 17, 2026",
+    "date_iso": "2026-12-17",
+    "author": "Jordan Webb",
+    "image": "https://images.pexels.com/photos/15961010/pexels-photo-15961010.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "psycnet.apa.org",
+      "link.springer.com"
+    ],
+    "posted_iso": "2026-12-20",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "Zoom's Audio Filter Nearly Broke Remote Music Lessons in 2020",
+    "slug": "2020-zoom-remote-music-lessons-audio",
+    "meta_description": "In 2020 Zoom's noise filter chopped held notes and a summer aerosol study reshaped rehearsals. Here's what it meant for teaching music reading.",
+    "date": "April 16, 2020",
+    "date_iso": "2020-04-16",
+    "author": "Tom Clarke",
+    "image": "https://images.pexels.com/photos/32463188/pexels-photo-32463188.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "blog.zoom.us",
+      "nfhs.org",
+      "nafme.org"
+    ],
+    "posted_iso": "2026-12-20",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
