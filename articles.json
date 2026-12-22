@@ -961,5 +961,22 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Ear Drummers Should Read the Road Map Before the Notes",
+    "slug": "read-drum-chart-playing-by-ear",
+    "meta_description": "Play by ear? Learn how to read a drum chart by mapping the form first, then the hits, then the grooves. A working drummer's method.",
+    "date": "December 22, 2026",
+    "date_iso": "2026-12-22",
+    "author": "Henrik Nyborg",
+    "image": "https://images.pexels.com/photos/7095564/pexels-photo-7095564.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "doi.org",
+      "pas.org"
+    ],
+    "posted_iso": "2026-12-22",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
