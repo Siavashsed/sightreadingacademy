@@ -978,5 +978,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Student Can Name a Fifth but Can't Sing One",
+    "slug": "interval-recognition-sing-before-naming",
+    "meta_description": "The interval recognition method most teachers skip: sing it first, name it second. A 10 minute routine from a teacher who performs.",
+    "date": "December 24, 2026",
+    "date_iso": "2026-12-24",
+    "author": "Henrik Nyborg",
+    "image": "https://images.pexels.com/photos/9002796/pexels-photo-9002796.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "doi.org",
+      "journals.sagepub.com",
+      "global.oup.com"
+    ],
+    "posted_iso": "2026-12-24",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
