@@ -996,5 +996,21 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Bow Is Moving Your Pitch. Stop Practicing Them Apart",
+    "slug": "bow-control-and-intonation-one-skill",
+    "meta_description": "Bow control and intonation are one skill. Why bow weight, speed and contact point change your pitch, and a drone drill that trains both at once.",
+    "date": "December 26, 2026",
+    "date_iso": "2026-12-26",
+    "author": "Jonas Eklund",
+    "image": "https://images.pexels.com/photos/11362011/pexels-photo-11362011.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "doi.org"
+    ],
+    "posted_iso": "2026-12-26",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
