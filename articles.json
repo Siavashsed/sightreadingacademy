@@ -1012,5 +1012,40 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Eyes Are Reading Too Many Notes. Read Chords Instead.",
+    "slug": "sight-reading-chord-progressions-piano-shapes",
+    "meta_description": "Sight-read chord progressions at the piano by spotting shapes, bass movement and shared notes. A working teacher's method, with a daily drill.",
+    "date": "December 27, 2026",
+    "date_iso": "2026-12-27",
+    "author": "Rachel Kim",
+    "image": "https://images.pexels.com/photos/7570102/pexels-photo-7570102.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "doi.org"
+    ],
+    "posted_iso": "2026-12-27",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "California's $1 Billion Music Money Needs a Receipt in 2024",
+    "slug": "prop-28-music-money-2024",
+    "meta_description": "Prop 28 music education money reached California schools in 2024. Why parents and teachers should check where every dollar goes.",
+    "date": "September 11, 2024",
+    "date_iso": "2024-09-11",
+    "author": "Henrik Nyborg",
+    "image": "https://images.pexels.com/photos/8520178/pexels-photo-8520178.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "lao.ca.gov",
+      "ballotpedia.org",
+      "edsource.org"
+    ],
+    "posted_iso": "2026-12-27",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
