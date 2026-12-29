@@ -1064,5 +1064,22 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Groove Dies at the Click Because You're Chasing It",
+    "slug": "playing-to-click-without-losing-feel",
+    "meta_description": "Playing to a click without losing the feel means hearing it as a reference, not a target. Drills for drums, piano and violin.",
+    "date": "December 29, 2026",
+    "date_iso": "2026-12-29",
+    "author": "Tom Clarke",
+    "image": "https://images.pexels.com/photos/7715387/pexels-photo-7715387.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "link.springer.com",
+      "doi.org"
+    ],
+    "posted_iso": "2026-12-29",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
