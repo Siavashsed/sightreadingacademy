@@ -1081,5 +1081,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Pros Get 30 Seconds With the Page. They Don't Waste One.",
+    "slug": "professional-sight-reading-audition-prep",
+    "meta_description": "How professionals prepare for a sight-reading audition: daily cold reads, a fixed 30-second scan, and a rule against stopping.",
+    "date": "December 30, 2026",
+    "date_iso": "2026-12-30",
+    "author": "Henrik Nyborg",
+    "image": "https://images.pexels.com/photos/5004495/pexels-photo-5004495.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "doi.org",
+      "abrsm.org",
+      "apa.org"
+    ],
+    "posted_iso": "2026-12-30",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
